@@ -7,8 +7,8 @@ repo you are writing into is empty; you populate it.
 # ENVIRONMENT (verified, do not re-derive)
 
 - OS: Termux on Samsung Android tablet, no root, no proot, no container.
-- Termux home: /data/data/com.termux/files/home
-- Shared storage (FUSE, slow but readable): /storage/emulated/0
+- Termux home: ~
+- Shared storage (FUSE, slow but readable): /sdcard
 - SD card: /storage/ED7B-AD5A
 - Available: python3, node, npm, git, curl, jq, rg, sqlite3, clang, rustc,
   cargo, go, termux-api, termux-keystore
@@ -43,8 +43,8 @@ Android-only now. They want, in order:
    - /storage/ED7B-AD5A/r26/Loosies
    - /storage/ED7B-AD5A/r26/Notes
    - /storage/ED7B-AD5A/root_2026/Sorties
-   - /storage/emulated/0/RECOVERY_ZONE/Loosies
-   - /storage/emulated/0/RECOVERY_ZONE/Notes
+   - /sdcard/RECOVERY_ZONE/Loosies
+   - /sdcard/RECOVERY_ZONE/Notes
    Accept additional dirs via HARVEST_DIRS env var (colon-separated).
 2. The vault the harvester writes.
 3. Nothing else. Any existing vault.json, config file, or session log that
