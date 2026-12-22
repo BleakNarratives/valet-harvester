@@ -9,7 +9,7 @@ repo you are writing into is empty; you populate it.
 - OS: Termux on Samsung Android tablet, no root, no proot, no container.
 - Termux home: ~
 - Shared storage (FUSE, slow but readable): /sdcard
-- SD card: /storage/ED7B-AD5A
+- SD card: /sdcard
 - Available: python3, node, npm, git, curl, jq, rg, sqlite3, clang, rustc,
   cargo, go, termux-api, termux-keystore
 - Missing: gpg, age, pass, sops
@@ -40,9 +40,9 @@ Android-only now. They want, in order:
 1. Harvest docs (user hand-authored, HIGHEST). Scan dirs:
    - ~/Loosies
    - ~/Notes
-   - /storage/ED7B-AD5A/r26/Loosies
-   - /storage/ED7B-AD5A/r26/Notes
-   - /storage/ED7B-AD5A/root_2026/Sorties
+   - /sdcard/r26/Loosies
+   - /sdcard/r26/Notes
+   - /sdcard/root_2026/Sorties
    - /sdcard/RECOVERY_ZONE/Loosies
    - /sdcard/RECOVERY_ZONE/Notes
    Accept additional dirs via HARVEST_DIRS env var (colon-separated).

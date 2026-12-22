@@ -11,9 +11,9 @@ from pathlib import Path
 DEFAULT_DIRS = [
     "~/Loosies",
     "~/Notes",
-    "/storage/ED7B-AD5A/r26/Loosies",
-    "/storage/ED7B-AD5A/r26/Notes",
-    "/storage/ED7B-AD5A/root_2026/Sorties",
+    "/sdcard/r26/Loosies",
+    "/sdcard/r26/Notes",
+    "/sdcard/root_2026/Sorties",
     "/storage/emulated/0/RECOVERY_ZONE/Loosies",
     "/storage/emulated/0/RECOVERY_ZONE/Notes",
 ]
